@@ -48,3 +48,6 @@ build/
 
 # Exclude tessdata directory
 src/main/resources/tessdata/
+
+# Exclude auto folder
+src/main/java/client/auto/

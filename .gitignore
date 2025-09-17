@@ -45,3 +45,6 @@ build/
 !src/
 !src/**
 !pom.xml
+
+# Exclude tessdata directory
+src/main/resources/tessdata/

@@ -40,7 +40,8 @@ build/
 # Ignore everything
 *
 
-# But not these files
+# But not these files and directories
 !.gitignore
 !src/
+!src/**
 !pom.xml
